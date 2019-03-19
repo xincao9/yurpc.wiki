@@ -1,1 +1,1 @@
-Welcome to the jsonrpc wiki!
+近期会在性能和生态两个方向，同时发展。
