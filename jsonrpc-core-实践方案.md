@@ -1,3 +1,15 @@
+#### 配置 config.properties
+
+```
+jsonrpc.client.serverList=localhost:12306
+jsonrpc.client.connectionTimeoutMS=5000
+jsonrpc.client.invokeTimeoutMS=1000
+
+jsonrpc.server.port=12306
+jsonrpc.server.ioThreadBoss=1
+jsonrpc.server.ioThreadWorker=4
+```
+
 ####  服务端启动
 
 ```
