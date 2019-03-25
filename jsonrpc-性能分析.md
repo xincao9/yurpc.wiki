@@ -18,3 +18,6 @@ Running 30s test @ http://localhost:8080/stream
 Requests/sec:  12645.19
 Transfer/sec:      2.93MB
 ```
+```
+结论：网卡读写吞吐量为 88.03MB，接近于极限值 100MB
+```
