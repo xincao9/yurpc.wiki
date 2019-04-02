@@ -9,10 +9,10 @@ macOS Mojava
 **_压测工具_**
 
 * [jsonrpc-benchmark](https://oss.sonatype.org/service/local/repositories/releases/content/com/github/xincao9/jsonrpc-benchmark/1.2.4/jsonrpc-benchmark-1.2.4.jar)
-* /dubbo/stream dubbo用来模拟计算密集型应用
-* /dubbo/sleep dubbo用来模拟IO密集型应用, 提供者sleep时间为 0-50ms 的随机时间，期望值为25ms
-* /jsonrpc/stream jsonrpc用来模拟计算密集型应用
-* /jsonrpc/sleep jsonrpc用来模拟IO密集型应用, 提供者sleep时间为 0-50ms 的随机时间，期望值为25ms
+* /dubbo/stream 用来模拟计算密集型应用
+* /dubbo/sleep 用来模拟IO密集型应用, 提供者sleep时间为 0-50ms 的随机时间，期望值为25ms
+* /jsonrpc/stream 用来模拟计算密集型应用
+* /jsonrpc/sleep 用来模拟IO密集型应用, 提供者sleep时间为 0-50ms 的随机时间，期望值为25ms
 
 **数据表格**
 
