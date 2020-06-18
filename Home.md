@@ -1,4 +1,4 @@
-## jsonrpc
+## YuRPC
 
 ### 高性能RPC框架
 
@@ -68,7 +68,7 @@ public interface SayService {
 **_提供者实现服务接口_**
 
 ```
-@JsonRPCService
+@YuRPCService
 public class SayServiceImpl implements SayService {
 
     @Override
@@ -83,7 +83,7 @@ public class SayServiceImpl implements SayService {
 
 ```
 @SpringBootApplication
-@EnableJsonRPC(server = true)
+@EnableYuRPC(server = true)
 public class ApplicationProvider {
 
     public static void main(String... args) {
@@ -96,11 +96,11 @@ public class ApplicationProvider {
 
 ```
 @SpringBootApplication
-@EnableJsonRPC(client = true)
+@EnableYuRPC(client = true)
 public class ApplicationConsumer {
 
-    @JsonRPCAutowired
-    private SayService sayService; // 可以在任何spring bean 中注入jsonrpc服务
+    @YuRPCAutowired
+    private SayService sayService; // 可以在任何spring bean 中注入yurpc服务
 
 
     public static void main(String... args) {
@@ -113,7 +113,7 @@ public class ApplicationConsumer {
             for (int no = 0; no < 100; no++) {
                 String value = RandomStringUtils.randomAscii(128);
                 Say say = new Say(no, value);
-                System.out.println(sayService.perform(say)); // 远程调用jsonrpc服务
+                System.out.println(sayService.perform(say)); // 远程调用yurpc服务
             }
         };
     }
